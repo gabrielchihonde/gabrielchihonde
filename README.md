@@ -70,6 +70,7 @@ Here are some ideas to get you started:
 
 ---
 
+<!--
 ## 📊 GitHub Stats:
 
 <p align="left">
@@ -82,7 +83,7 @@ Here are some ideas to get you started:
 </p>
 
 ---
-
+-->
 ## ✍️ Random Dev Quote
 
 ![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
